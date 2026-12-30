@@ -1,5 +1,8 @@
-### <img align="right" width="116" src="./assets/cat.png" alt="A kitten at a computer"> hey, I'm Lony &nbsp;<img src="./assets/shark.svg" width="42" align="absmiddle" alt="">
-
+<img align="right" width="116" src="./assets/cat.png" alt="A kitten at a computer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
+  <img src="./assets/intro-light.svg" width="196" alt="hey, I'm Lony">
+</picture><br>
 I study engineering at INSA Rennes. I mostly write Python, sometimes Rust. A surprising amount of it ends up running on Discord.
 
 I also play Minecraft and CS2, usually when I should be studying.
