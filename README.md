@@ -1,6 +1,4 @@
-<img align="right" width="116" src="./assets/cat.png" alt="A kitten at a computer">
-
-### hey, I'm Lony &nbsp;<img src="./assets/shark.svg" width="42" alt="">
+### <img align="right" width="116" src="./assets/cat.png" alt="A kitten at a computer"> hey, I'm Lony &nbsp;<img src="./assets/shark.svg" width="42" align="absmiddle" alt="">
 
 I study engineering at INSA Rennes. I mostly write Python, sometimes Rust. A surprising amount of it ends up running on Discord.
 
