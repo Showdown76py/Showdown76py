@@ -1,86 +1,22 @@
-<div align="center">
+<img align="right" width="116" src="./assets/cat.png" alt="A kitten at a computer">
 
-<img alt="Lony. small tools for annoying problems" width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=150&color=0:6E07EB,100:AB4DFF&text=Lony&fontColor=FFFFFF&fontSize=60&fontAlignY=42&desc=small%20tools%20for%20annoying%20problems&descSize=18&descAlignY=72">
+### hey, I'm Lony &nbsp;<img src="./assets/shark.svg" width="42" alt="">
 
-[showdown.boo](https://showdown.boo) &nbsp;·&nbsp; [me@showdown.boo](mailto:me@showdown.boo) &nbsp;·&nbsp; INSA Rennes &nbsp;·&nbsp; FR / EN
+I study engineering at INSA Rennes. I mostly write Python, sometimes Rust. A surprising amount of it ends up running on Discord.
 
-</div>
+I also play Minecraft and CS2, usually when I should be studying.
 
-## whoami
+### a few things I've built
 
-French engineering student. When something annoys me long enough, I write the tool that fixes it, usually in Python, sometimes in Rust.
+<img src="./assets/beaconmcp.svg" width="22" align="absmiddle" alt=""> &nbsp;**[BeaconMCP](https://github.com/Showdown76py/BeaconMCP)** &nbsp; `MCP / homelab`  
+When a Proxmox node freezes and SSH goes silent, BeaconMCP lets my AI assistant check the hardware and reboot the machine through iLO or IPMI.
 
-So far that's a microphone that ignores my own speakers, MCP servers that let a model reach real infrastructure, a pile of Discord bots and the odd security tool. The rest of the time, I'm probably gaming, studying or hanging out (i touch grass).
+<img src="./assets/apex.svg" width="22" align="absmiddle" alt=""> &nbsp;**[Apex](https://github.com/Showdown76py/Apex)** &nbsp; `self-driving AI / simulation`  
+Can openpilot take the right exit at an Italian roundabout? Pick a route in BeamNG.tech, watch the AI drive, then replay the turn to compare its prediction with the path it took.
 
-## what I'm building
+<img src="./assets/hush.webp" width="22" align="absmiddle" alt=""> &nbsp;**[Hush](https://github.com/Showdown76py/Hush)** &nbsp; `macOS`  
+Play Spotify through your Mac’s speakers while you’re on Discord. Hush uses Apple’s echo cancellation so your friends hear you without getting the whole playlist.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+---
 
-<a href="https://github.com/Showdown76py/Hush">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=Hush&hide_border=true&border_radius=12&bg_color=0D1117&title_color=AB4DFF&text_color=C9D1D9&icon_color=AB4DFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=Hush&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-  <img alt="Hush repository card" src="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=Hush&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-</picture>
-</a>
-
-A clean mic on macOS. Apple's echo cancellation strips whatever your speakers play, so Discord hears you and not your Spotify.
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Showdown76py/BeaconMCP">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=BeaconMCP&hide_border=true&border_radius=12&bg_color=0D1117&title_color=AB4DFF&text_color=C9D1D9&icon_color=AB4DFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=BeaconMCP&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-  <img alt="BeaconMCP repository card" src="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=BeaconMCP&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-</picture>
-</a>
-
-One MCP endpoint for a Proxmox cluster, the BMCs under it (iLO, IPMI) and plain SSH hosts. Power-cycling a frozen node shouldn't mean opening four web UIs.
-
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Showdown76py/PteroMCP">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=PteroMCP&hide_border=true&border_radius=12&bg_color=0D1117&title_color=AB4DFF&text_color=C9D1D9&icon_color=AB4DFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=PteroMCP&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-  <img alt="PteroMCP repository card" src="https://stats-lilac.vercel.app/api/pin/?username=Showdown76py&repo=PteroMCP&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-</picture>
-</a>
-
-The same idea for Pterodactyl and Pelican. An agent can create a server, edit its files, restart it and read the console through the panel's own API.
-
-</td>
-</tr>
-</table>
-
-## stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?theme=dark&perline=8&i=python%2Cflask%2Cfastapi%2Cdiscord%2Cjs%2Chtml%2Ccss%2Cbash%2Cubuntu%2Cdocker%2Cgit%2Cgithubactions%2Cmysql%2Csqlite%2Ccloudflare%2Cgcp">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?theme=light&perline=8&i=python%2Cflask%2Cfastapi%2Cdiscord%2Cjs%2Chtml%2Ccss%2Cbash%2Cubuntu%2Cdocker%2Cgit%2Cgithubactions%2Cmysql%2Csqlite%2Ccloudflare%2Cgcp">
-  <img alt="Python, Flask, FastAPI, Discord, JavaScript, HTML, CSS, Bash, Ubuntu, Docker, Git, GitHub Actions, MySQL, SQLite, Cloudflare, GCP" src="https://skillicons.dev/icons?theme=light&perline=8&i=python%2Cflask%2Cfastapi%2Cdiscord%2Cjs%2Chtml%2Ccss%2Cbash%2Cubuntu%2Cdocker%2Cgit%2Cgithubactions%2Cmysql%2Csqlite%2Ccloudflare%2Cgcp">
-</picture>
-
-also: `MCP` · `Proxmox` · `Pterodactyl / Pelican` · `iLO / IPMI`
-
-<details>
-<summary><b>stats</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://stats-lilac.vercel.app/api/top-langs/?username=Showdown76py&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=0D1117&title_color=AB4DFF&text_color=C9D1D9">
-  <source media="(prefers-color-scheme: light)" srcset="https://stats-lilac.vercel.app/api/top-langs/?username=Showdown76py&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F">
-  <img alt="Most used languages" height="170" src="https://stats-lilac.vercel.app/api/top-langs/?username=Showdown76py&layout=compact&langs_count=8&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://stats-lilac.vercel.app/api?username=Showdown76py&count_private=true&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=AB4DFF&text_color=C9D1D9&icon_color=AB4DFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://stats-lilac.vercel.app/api?username=Showdown76py&count_private=true&show_icons=true&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-  <img alt="GitHub stats" height="170" src="https://stats-lilac.vercel.app/api?username=Showdown76py&count_private=true&show_icons=true&hide_border=true&border_radius=12&bg_color=FFFFFF&title_color=6E07EB&text_color=24292F&icon_color=6E07EB">
-</picture>
-
-</details>
+[showdown.boo](https://showdown.boo) &nbsp; · &nbsp; [Discord](https://discord.com/users/901809620165722112) &nbsp; · &nbsp; [email](mailto:me@showdown.boo) &nbsp; · &nbsp; FR / EN
